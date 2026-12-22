@@ -3,6 +3,7 @@
 ## Project Overview
 
 This assessment focuses on Python fundamentals, data engineering workflows, employee data processing, and Git collaboration.
+This project demonstrates Python programming, data cleaning, REST API integration, data analysis, visualization, and Git version control.
 
 ## Project Structure
 
