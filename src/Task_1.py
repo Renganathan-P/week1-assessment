@@ -34,7 +34,7 @@ class Manager(Employee):
     def get_details(self):
         return f"{self.name} - Team size: {self.team_size}"
 
-with open("data/employees.csv", "r") as file:
+with open("../data/employees.csv", "r") as file:
     employees = list(csv.DictReader(file))
 
 above_50000 = [
